@@ -4,8 +4,6 @@
 
 - `Main` Branch
     - Release를 해도 문제가 없는 상태
-    - `Main` 에 게시된 상태는 각자 Team Leader들의 주도 하에 즉시 배포되도록 합니다.
-        - 클라우드 or Local 결정이나 CD/CI는 자율로 사용하되, 첫 번째 팀장 미팅에서 결정합시다
 - `Dev` Branch
     - 다음 Release를 개발하는 상태
     - 하나의 Function이 완벽히 개발되었을 때 자주자주 Dev에 반영하도록 합니다.
@@ -24,7 +22,7 @@
 
 - Commit message는 반드시 아래와 같이 semantic commit messages rule을 따르도록 합니다.
 - subject의 첫글자는 반드시 대문자여야 합니다.
-    - 한글도 가능하며, 한글은 당연히 예외로 합니다.
+    - 한글도 가능합니다.
     
 
 ### Format: `<Issue Number>-<type>(<scope>): <subject>`
