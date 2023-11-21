@@ -1,1 +1,1 @@
-Welcome to the POIM wiki!
+[Git Branching Stratage](https://github.com/SKKU-AIProject-Team7/POIM/wiki/Git-Branching-Strategy)
